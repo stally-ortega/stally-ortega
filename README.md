@@ -1,16 +1,86 @@
-<h1 align="center">Hola 👋, Me llamo Michael Stally Beleño Ortega</h1>
-<h3 align="center">Un estudiante apasionado por el desarrollo de software, interesado en los sistemas de información y el aprendizaje de continuo de metodologías, patrones de diseño y tecnologías de desarrollo web, aplicaciones móviles y bases de datos.</h3>
+# Michael Stally Beleño Ortega
 
-- 🌱 Actualmente estoy aprendiendo **Angular**
+**Analista de TI | Desarrollo de software, automatización e IA aplicada**
 
-- 💬 Puedes preguntarme sobre **Java, JavaScript, Sql y Vba**
+[Español](#sobre-mí) · [English](#english) · [LinkedIn](https://linkedin.com/in/stally-ortega)
 
-- 📫 Puedes contactarme a mi correo **maikol.stally@gmail.com**
+## Sobre mí
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/stally-ortega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="stally-ortega" height="30" width="40" /></a>
-</p>
+Soy analista de TI y estudiante de Ingeniería de Sistemas. Desarrollo soluciones que integran sistemas, automatizan procesos operativos y aplican inteligencia artificial a problemas reales.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+Mi experiencia combina desarrollo de software en Python, administración de infraestructura, integración de APIs y despliegue de servicios. Actualmente profundizo en Machine Learning con el objetivo de especializarme como ML Engineer.
+
+## Experiencia y proyectos profesionales
+
+- **Automatización inteligente de mesa de ayuda:** desarrollé una solución con Python, FastAPI, GLPI y Google Chat para gestionar tickets de principio a fin, desde su creación y asignación hasta el seguimiento, la gestión de evidencias y el cierre. Implementé clasificación híbrida semántica-léxica mediante embeddings e inferencia con LLMs para estandarizar categorías y agilizar la atención, incluyendo operaciones masivas.
+- **Automatización de inventario TI:** integré GLPI y Snipe-IT mediante Python para sincronizar automáticamente información de hardware y sistemas operativos, evitando actualizaciones manuales después de cambios en los equipos.
+- **Infraestructura y operaciones:** soporte técnico de niveles 1 y 2, administración de servidores Linux, máquinas virtuales en Google Cloud, servicios contenerizados, Active Directory, Google Workspace y herramientas de gestión TI.
+
+## Proyectos públicos seleccionados
+
+| Proyecto | Descripción |
+| --- | --- |
+| [MMA Scraper ETL](https://github.com/stally-ortega/mma_scraper_etl) | Pipeline ETL en Python y Docker con normalización de datos, sincronización incremental y persistencia en MongoDB. |
+| [CVMaker](https://github.com/stally-ortega/CVMaker) | Generador de currículums en Angular y TypeScript, con vista previa en tiempo real y exportación a PDF. |
+| [Teams Chat Exporter](https://github.com/stally-ortega/teams-chat-exporter) | Automatización con Python y Playwright para exportar conversaciones a HTML y JSON. |
+
+## Tecnologías
+
+| Área | Experiencia |
+| --- | --- |
+| Desarrollo y automatización | Python, FastAPI, REST APIs, webhooks, n8n, PowerShell, Bash, Selenium, Playwright |
+| IA aplicada y datos | Ollama, embeddings, búsqueda vectorial, RAG, Pandas, NumPy, SQL |
+| Infraestructura y seguridad | Linux, Docker, Docker Compose, Google Cloud, Traefik, Nginx, OpenBao |
+| Desarrollo web | TypeScript, Angular, JavaScript, Node.js |
+| Gestión de servicios TI | Active Directory, Google Workspace, GLPI, Snipe-IT, pfSense, Bitdefender GravityZone |
+| Aprendizaje actual | Scikit-learn, PyTorch, TensorFlow, XGBoost, entrenamiento y evaluación de modelos |
+
+## Contacto
+
+[LinkedIn](https://linkedin.com/in/stally-ortega) · [Correo electrónico](mailto:maikol.stally@gmail.com)
+
+---
+
+## English
+
+<details>
+<summary><strong>Read the English version</strong></summary>
+
+## About me
+
+**IT Analyst | Software Development, Automation & Applied AI**
+
+I am an IT analyst and Systems Engineering student. I build solutions that integrate systems, automate operational workflows, and apply artificial intelligence to real-world problems.
+
+My experience combines Python software development, infrastructure administration, API integration, and service deployment. I am currently expanding my machine learning skills with the goal of specializing as an ML Engineer.
+
+## Professional experience and projects
+
+- **AI-assisted IT service desk automation:** developed a solution using Python, FastAPI, GLPI, and Google Chat to manage the entire ticket lifecycle, from creation and assignment to follow-up, attachments, and resolution. Implemented hybrid semantic and lexical classification using embeddings and LLM inference to standardize categories and streamline support, including batch operations.
+- **IT asset inventory automation:** integrated GLPI and Snipe-IT using Python to automatically synchronize hardware and operating system information, eliminating manual updates after device changes.
+- **Infrastructure and operations:** Level 1 and Level 2 IT support, Linux server administration, Google Cloud virtual machines, containerized services, Active Directory, Google Workspace, and IT management tools.
+
+## Selected public projects
+
+| Project | Description |
+| --- | --- |
+| [MMA Scraper ETL](https://github.com/stally-ortega/mma_scraper_etl) | Python and Docker ETL pipeline with data normalization, incremental synchronization, and MongoDB persistence. |
+| [CVMaker](https://github.com/stally-ortega/CVMaker) | Angular and TypeScript resume builder with live preview and PDF export. |
+| [Teams Chat Exporter](https://github.com/stally-ortega/teams-chat-exporter) | Python and Playwright automation for exporting conversations to HTML and JSON. |
+
+## Technologies
+
+| Area | Experience |
+| --- | --- |
+| Development and automation | Python, FastAPI, REST APIs, webhooks, n8n, PowerShell, Bash, Selenium, Playwright |
+| Applied AI and data | Ollama, embeddings, vector search, RAG, Pandas, NumPy, SQL |
+| Infrastructure and security | Linux, Docker, Docker Compose, Google Cloud, Traefik, Nginx, OpenBao |
+| Web development | TypeScript, Angular, JavaScript, Node.js |
+| IT service management | Active Directory, Google Workspace, GLPI, Snipe-IT, pfSense, Bitdefender GravityZone |
+| Currently learning | Scikit-learn, PyTorch, TensorFlow, XGBoost, model training and evaluation |
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/stally-ortega) · [Email](mailto:maikol.stally@gmail.com)
+
+</details>
